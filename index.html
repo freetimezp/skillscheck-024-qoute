@@ -1,18 +1,806 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-<head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <title>Project</title>
-</head>
+        <meta name="theme-color" content="#17131f" />
+        <meta
+            name="description"
+            content="Skills Check 024 — Practice semantic quote blocks, blockquote elements and decorative CSS styling."
+        />
 
-<body>
-    start
+        <title>Skills Check 024 — Simple Quote Block</title>
 
-    <script src="./assets/js/main.js"></script>
-</body>
+        <!-- Fonts -->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap"
+            rel="stylesheet"
+        />
 
+        <!-- Font Awesome -->
+        <link
+            rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        />
+
+        <link rel="stylesheet" href="./assets/css/style.css" />
+    </head>
+
+    <body>
+        <!-- ======================================
+            BACKGROUND ATMOSPHERE
+        ======================================= -->
+        <div class="ambient ambient-one" aria-hidden="true"></div>
+        <div class="ambient ambient-two" aria-hidden="true"></div>
+        <div class="noise-overlay" aria-hidden="true"></div>
+
+        <!-- ======================================
+            MOBILE HEADER
+        ======================================= -->
+        <header class="mobile-header">
+            <a href="#overview" class="mobile-brand">
+                <span class="brand-mark">F.</span>
+                <span>SKILLS<span class="brand-muted">CHECK</span></span>
+            </a>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
+                aria-controls="sidebar"
+            >
+                <i class="fa-solid fa-bars" aria-hidden="true"></i>
+            </button>
+        </header>
+
+        <!-- ======================================
+            SIDEBAR OVERLAY
+        ======================================= -->
+        <div
+            class="sidebar-overlay"
+            id="sidebarOverlay"
+            aria-hidden="true"
+        ></div>
+
+        <!-- ======================================
+            SIDEBAR
+        ======================================= -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-inner">
+                <a href="#overview" class="brand">
+                    <span class="brand-mark">F.</span>
+
+                    <span class="brand-copy">
+                        <strong>SKILLS<span>CHECK</span></strong>
+                        <small>FRONTEND LEARNING SERIES</small>
+                    </span>
+                </a>
+
+                <!-- Challenge information -->
+                <div class="sidebar-challenge">
+                    <span class="eyebrow">CURRENT CHALLENGE</span>
+
+                    <div class="challenge-number">
+                        <span>024</span>
+
+                        <span class="challenge-status">
+                            <span class="status-dot"></span>
+                            PRACTICE
+                        </span>
+                    </div>
+
+                    <h2>Simple<br />Quote Block</h2>
+
+                    <p>Semantic HTML, typography and decorative styling.</p>
+                </div>
+
+                <!-- Navigation -->
+                <nav class="sidebar-nav" aria-label="Main navigation">
+                    <span class="nav-heading">WORKSPACE</span>
+
+                    <a href="#overview" class="nav-link active">
+                        <i class="fa-regular fa-compass"></i>
+                        <span>Overview</span>
+                        <span class="nav-index">01</span>
+                    </a>
+
+                    <a href="#challenge" class="nav-link">
+                        <i class="fa-solid fa-quote-left"></i>
+                        <span>Challenge</span>
+                        <span class="nav-index">02</span>
+                    </a>
+
+                    <a href="#results" class="nav-link">
+                        <i class="fa-solid fa-chart-simple"></i>
+                        <span>Results</span>
+                        <span class="nav-index">03</span>
+                    </a>
+                </nav>
+
+                <!-- Learning progress -->
+                <div class="sidebar-progress">
+                    <div class="progress-heading">
+                        <span>SESSION PROGRESS</span>
+                        <span id="sidebarProgress">0%</span>
+                    </div>
+
+                    <div class="progress-track">
+                        <div
+                            class="progress-fill"
+                            id="sidebarProgressFill"
+                        ></div>
+                    </div>
+
+                    <p>Every question brings a new detail into focus.</p>
+                </div>
+
+                <!-- Footer -->
+                <div class="sidebar-footer">
+                    <span class="footer-label">LEARNING ROADMAP</span>
+
+                    <div class="footer-info">
+                        <span>HTML / CSS</span>
+                        <span>024 / 1000</span>
+                    </div>
+
+                    <a
+                        href="https://freetimezp.github.io/roadmap-web-coding/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="roadmap-link"
+                    >
+                        Explore roadmap
+                        <i class="fa-solid fa-arrow-up-right-from-square"></i>
+                    </a>
+                </div>
+            </div>
+        </aside>
+
+        <!-- ======================================
+            MAIN CONTENT
+        ======================================= -->
+        <main class="main-content">
+            <!-- ==================================
+                01. OVERVIEW
+            =================================== -->
+            <section class="section overview-section" id="overview">
+                <div class="topbar">
+                    <div class="breadcrumb">
+                        <span>SKILLS CHECK</span>
+                        <i class="fa-solid fa-chevron-right"></i>
+                        <span>HTML / CSS FUNDAMENTALS</span>
+                    </div>
+
+                    <div class="topbar-meta">
+                        <span class="online-indicator"></span>
+                        INTERACTIVE SESSION
+                    </div>
+                </div>
+
+                <!-- Hero -->
+                <div class="hero-layout">
+                    <div class="hero-content">
+                        <div class="hero-kicker">
+                            <span class="kicker-line"></span>
+                            <span>FRONTEND SKILL SERIES / 024</span>
+                        </div>
+
+                        <h1>
+                            Words<br />
+                            with <span>meaning.</span>
+                        </h1>
+
+                        <p class="hero-description">
+                            Give meaningful words a place to stand. Explore
+                            semantic blockquotes, expressive typography and
+                            decorative details that transform simple text into a
+                            thoughtful design element.
+                        </p>
+
+                        <div class="hero-meta">
+                            <div class="meta-item">
+                                <i class="fa-regular fa-circle-question"></i>
+                                <span>20 QUESTIONS</span>
+                            </div>
+
+                            <div class="meta-item">
+                                <i class="fa-regular fa-clock"></i>
+                                <span>10–15 MIN</span>
+                            </div>
+
+                            <div class="meta-item">
+                                <i class="fa-solid fa-signal"></i>
+                                <span>BEGINNER</span>
+                            </div>
+                        </div>
+
+                        <button
+                            class="primary-button"
+                            id="startChallenge"
+                            type="button"
+                        >
+                            <span>Begin challenge</span>
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                        <p class="hero-footnote">
+                            <i class="fa-solid fa-shield-halved"></i>
+                            Your progress is saved locally in your browser.
+                        </p>
+                    </div>
+
+                    <!-- Hero quote artwork -->
+                    <div class="hero-visual">
+                        <div class="visual-topline">
+                            <span>FIG. 024</span>
+                            <span>TYPOGRAPHY STUDY</span>
+                        </div>
+
+                        <div class="quote-artwork">
+                            <div class="artwork-orbit orbit-one"></div>
+                            <div class="artwork-orbit orbit-two"></div>
+
+                            <div class="artwork-card">
+                                <span class="artwork-quote-mark">“</span>
+
+                                <p>
+                                    Simplicity is the ultimate
+                                    <em>sophistication.</em>
+                                </p>
+
+                                <div class="artwork-divider"></div>
+
+                                <div class="artwork-author">
+                                    <span class="author-line"></span>
+                                    <span>DESIGN PRINCIPLE</span>
+                                </div>
+                            </div>
+
+                            <span class="artwork-label label-one">
+                                01 / SEMANTICS
+                            </span>
+
+                            <span class="artwork-label label-two">
+                                02 / STYLE
+                            </span>
+
+                            <span class="artwork-point point-one"></span>
+                            <span class="artwork-point point-two"></span>
+                        </div>
+
+                        <div class="visual-bottomline">
+                            <span>EDITORIAL ELEMENTS</span>
+                            <span>01 — 03</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Learning objectives -->
+                <div class="learning-section">
+                    <div class="section-heading">
+                        <div>
+                            <span class="eyebrow">WHAT YOU WILL LEARN</span>
+                            <h2>Make every detail count.</h2>
+                        </div>
+
+                        <span class="section-count">03 TOPICS</span>
+                    </div>
+
+                    <div class="learning-grid">
+                        <article class="learning-card">
+                            <div class="learning-card-top">
+                                <span class="learning-icon violet">
+                                    <i class="fa-solid fa-code"></i>
+                                </span>
+
+                                <span class="learning-index">01</span>
+                            </div>
+
+                            <h3>Semantic blockquote</h3>
+
+                            <p>
+                                Understand the purpose of blockquote, quotation
+                                structure and meaningful HTML.
+                            </p>
+
+                            <span class="learning-tag">HTML & SEMANTICS</span>
+                        </article>
+
+                        <article class="learning-card">
+                            <div class="learning-card-top">
+                                <span class="learning-icon orange">
+                                    <i class="fa-solid fa-quote-left"></i>
+                                </span>
+
+                                <span class="learning-index">02</span>
+                            </div>
+
+                            <h3>Decorative styling</h3>
+
+                            <p>
+                                Create quotation marks, accents, borders and
+                                visual details with CSS.
+                            </p>
+
+                            <span class="learning-tag">CSS & DECORATION</span>
+                        </article>
+
+                        <article class="learning-card">
+                            <div class="learning-card-top">
+                                <span class="learning-icon blue">
+                                    <i class="fa-solid fa-font"></i>
+                                </span>
+
+                                <span class="learning-index">03</span>
+                            </div>
+
+                            <h3>Typography & spacing</h3>
+
+                            <p>
+                                Combine font families, line-height, padding and
+                                responsive layouts.
+                            </p>
+
+                            <span class="learning-tag">TYPE & LAYOUT</span>
+                        </article>
+                    </div>
+                </div>
+
+                <!-- Instructions -->
+                <div class="instructions-panel">
+                    <div class="instructions-icon">
+                        <i class="fa-regular fa-lightbulb"></i>
+                    </div>
+
+                    <div class="instructions-content">
+                        <span class="eyebrow">BEFORE YOU START</span>
+
+                        <h3>Structure first. Decoration second.</h3>
+
+                        <p>
+                            A quote block is more than a large quotation mark
+                            and italic text. Learn to distinguish semantic HTML
+                            from visual presentation. Choose accessible,
+                            maintainable solutions before adding decorative CSS.
+                        </p>
+                    </div>
+
+                    <div class="instructions-decoration">024</div>
+                </div>
+            </section>
+
+            <!-- ==================================
+                02. CHALLENGE
+            =================================== -->
+            <section class="section challenge-section" id="challenge">
+                <div class="section-top">
+                    <div>
+                        <span class="eyebrow">KNOWLEDGE ASSESSMENT / 024</span>
+                        <h2>Test your skills.</h2>
+                        <p>Choose the best answer for each question.</p>
+                    </div>
+
+                    <div class="challenge-badge">
+                        <span class="status-dot"></span>
+                        CHALLENGE MODE
+                    </div>
+                </div>
+
+                <!-- Challenge workspace -->
+                <div class="quiz-workspace" id="quizWorkspace" hidden>
+                    <!-- Question column -->
+                    <div class="quiz-main">
+                        <div class="quiz-progress-header">
+                            <div>
+                                <span class="eyebrow">YOUR PROGRESS</span>
+
+                                <div class="question-counter">
+                                    <strong id="currentQuestionNumber">
+                                        01
+                                    </strong>
+                                    <span>/</span>
+                                    <span id="totalQuestions">20</span>
+                                </div>
+                            </div>
+
+                            <div
+                                class="question-category"
+                                id="questionCategory"
+                            >
+                                SEMANTIC HTML
+                            </div>
+                        </div>
+
+                        <div class="question-progress-track">
+                            <div
+                                class="question-progress-fill"
+                                id="questionProgressFill"
+                            ></div>
+                        </div>
+
+                        <!-- Question content -->
+                        <div class="question-card">
+                            <div class="question-label">
+                                <span class="question-label-dot"></span>
+                                <span id="questionLabel">QUESTION 01</span>
+                            </div>
+
+                            <h3 id="questionTitle">Loading question...</h3>
+
+                            <p
+                                class="question-description"
+                                id="questionDescription"
+                            ></p>
+
+                            <!-- Code example -->
+                            <div class="question-code" id="questionCode" hidden>
+                                <div class="code-header">
+                                    <span>CODE EXAMPLE</span>
+                                    <span id="questionCodeLanguage">HTML</span>
+                                </div>
+
+                                <pre><code id="questionCodeContent"></code></pre>
+                            </div>
+
+                            <!-- Answer options -->
+                            <div
+                                class="answer-options"
+                                id="answerOptions"
+                            ></div>
+
+                            <!-- Answer feedback -->
+                            <div
+                                class="answer-feedback"
+                                id="answerFeedback"
+                                role="status"
+                                aria-live="polite"
+                                hidden
+                            >
+                                <div class="feedback-icon">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+
+                                <div class="feedback-content">
+                                    <strong id="feedbackTitle">
+                                        Correct answer
+                                    </strong>
+
+                                    <p id="feedbackText"></p>
+                                </div>
+                            </div>
+
+                            <!-- Question actions -->
+                            <div class="question-actions">
+                                <button
+                                    class="text-button skip-question"
+                                    id="skipQuestion"
+                                    type="button"
+                                >
+                                    Skip question
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+
+                                <button
+                                    class="primary-button next-question"
+                                    id="nextQuestion"
+                                    type="button"
+                                    disabled
+                                >
+                                    <span>Check answer</span>
+                                    <i class="fa-solid fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Question map -->
+                        <div class="question-map-panel">
+                            <div class="map-heading">
+                                <div>
+                                    <span class="eyebrow">QUESTION MAP</span>
+                                    <h3>Your journey</h3>
+                                </div>
+
+                                <span id="mapAnsweredCount">
+                                    0 / 20 ANSWERED
+                                </span>
+                            </div>
+
+                            <div
+                                class="question-map"
+                                id="questionMap"
+                                aria-label="Question navigation map"
+                            ></div>
+
+                            <div class="map-legend">
+                                <span>
+                                    <i class="legend-dot current"></i>
+                                    Current
+                                </span>
+
+                                <span>
+                                    <i class="legend-dot correct"></i>
+                                    Correct
+                                </span>
+
+                                <span>
+                                    <i class="legend-dot incorrect"></i>
+                                    Incorrect
+                                </span>
+
+                                <span>
+                                    <i class="legend-dot skipped"></i>
+                                    Skipped
+                                </span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Right sidebar -->
+                    <aside class="quiz-sidebar">
+                        <div class="live-score-card">
+                            <span class="eyebrow">LIVE PERFORMANCE</span>
+
+                            <div
+                                class="score-ring"
+                                id="scoreRing"
+                                style="--score: 0"
+                            >
+                                <div class="score-ring-inner">
+                                    <strong id="liveScore">0%</strong>
+                                    <span>ACCURACY</span>
+                                </div>
+                            </div>
+
+                            <p id="scoreMessage">Your journey starts here.</p>
+                        </div>
+
+                        <div class="session-stats">
+                            <span class="eyebrow">SESSION OVERVIEW</span>
+
+                            <div class="stat-row">
+                                <span>
+                                    <i class="fa-solid fa-circle-dot"></i>
+                                    Answered
+                                </span>
+                                <strong id="answeredCount">0</strong>
+                            </div>
+
+                            <div class="stat-row">
+                                <span>
+                                    <i class="fa-solid fa-check"></i>
+                                    Correct
+                                </span>
+                                <strong id="correctCount">0</strong>
+                            </div>
+
+                            <div class="stat-row">
+                                <span>
+                                    <i class="fa-solid fa-xmark"></i>
+                                    Incorrect
+                                </span>
+                                <strong id="incorrectCount">0</strong>
+                            </div>
+                        </div>
+
+                        <div class="sidebar-tip">
+                            <span class="tip-icon">
+                                <i class="fa-regular fa-lightbulb"></i>
+                            </span>
+
+                            <div>
+                                <span class="eyebrow">DESIGN TIP</span>
+
+                                <p>
+                                    Semantic HTML describes the meaning of
+                                    content. CSS controls how it looks.
+                                </p>
+                            </div>
+                        </div>
+                    </aside>
+                </div>
+
+                <!-- Initial challenge state -->
+                <div class="challenge-intro" id="challengeIntro">
+                    <div class="challenge-intro-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+
+                    <span class="eyebrow">READY TO PRACTICE?</span>
+
+                    <h3>Give your knowledge a voice.</h3>
+
+                    <p>
+                        Complete 20 questions covering semantic blockquotes,
+                        decorative styling, typography and responsive layouts.
+                    </p>
+
+                    <button
+                        class="primary-button"
+                        id="beginChallenge"
+                        type="button"
+                    >
+                        <span>Start challenge</span>
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </button>
+                </div>
+            </section>
+
+            <!-- ==================================
+                03. RESULTS
+            =================================== -->
+            <section class="section results-section" id="results">
+                <div class="section-top">
+                    <div>
+                        <span class="eyebrow">CHALLENGE SUMMARY / 024</span>
+                        <h2>Your results.</h2>
+
+                        <p>
+                            Review your performance and identify areas to
+                            improve.
+                        </p>
+                    </div>
+
+                    <div class="results-badge">
+                        <i class="fa-solid fa-chart-pie"></i>
+                        PERFORMANCE REPORT
+                    </div>
+                </div>
+
+                <!-- Results content -->
+                <div class="results-content" id="resultsContent" hidden>
+                    <!-- Main result -->
+                    <div class="results-hero">
+                        <div class="result-score-visual">
+                            <div
+                                class="result-ring"
+                                id="resultRing"
+                                style="--score: 0"
+                            >
+                                <div class="result-ring-inner">
+                                    <strong id="resultPercentage">0%</strong>
+                                    <span>YOUR SCORE</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="result-summary">
+                            <span class="eyebrow">CHALLENGE COMPLETED</span>
+
+                            <h3 id="resultTitle">Well done!</h3>
+
+                            <p id="resultMessage">Your results are ready.</p>
+
+                            <div class="result-status" id="resultStatus">
+                                <i class="fa-solid fa-award"></i>
+                                <span>COMPLETED</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Result statistics -->
+                    <div class="result-stats-grid">
+                        <div class="result-stat">
+                            <span class="stat-icon violet">
+                                <i class="fa-solid fa-list-check"></i>
+                            </span>
+
+                            <strong id="resultTotal">20</strong>
+                            <span>TOTAL QUESTIONS</span>
+                        </div>
+
+                        <div class="result-stat">
+                            <span class="stat-icon green">
+                                <i class="fa-solid fa-check"></i>
+                            </span>
+
+                            <strong id="resultCorrect">0</strong>
+                            <span>CORRECT ANSWERS</span>
+                        </div>
+
+                        <div class="result-stat">
+                            <span class="stat-icon orange">
+                                <i class="fa-solid fa-xmark"></i>
+                            </span>
+
+                            <strong id="resultIncorrect">0</strong>
+                            <span>INCORRECT ANSWERS</span>
+                        </div>
+
+                        <div class="result-stat">
+                            <span class="stat-icon blue">
+                                <i class="fa-solid fa-star"></i>
+                            </span>
+
+                            <strong id="resultPoints">0</strong>
+                            <span>POINTS EARNED</span>
+                        </div>
+                    </div>
+
+                    <!-- Answer review -->
+                    <div class="review-section" id="reviewSection">
+                        <div class="review-heading">
+                            <div>
+                                <span class="eyebrow">LEARNING REVIEW</span>
+                                <h3>Review your answers.</h3>
+                            </div>
+
+                            <span id="reviewCount">20 QUESTIONS</span>
+                        </div>
+
+                        <div class="review-list" id="reviewList"></div>
+                    </div>
+
+                    <!-- Result actions -->
+                    <div class="result-actions">
+                        <button
+                            class="secondary-button"
+                            id="reviewAnswers"
+                            type="button"
+                        >
+                            <i class="fa-regular fa-eye"></i>
+                            Review answers
+                        </button>
+
+                        <button
+                            class="primary-button"
+                            id="restartQuiz"
+                            type="button"
+                        >
+                            <span>Try again</span>
+                            <i class="fa-solid fa-rotate-right"></i>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Empty result state -->
+                <div class="results-empty" id="resultsEmpty">
+                    <div class="empty-icon">
+                        <i class="fa-solid fa-quote-left"></i>
+                    </div>
+
+                    <span class="eyebrow">NO RESULTS YET</span>
+
+                    <h3>Your progress will appear here.</h3>
+
+                    <p>
+                        Complete the challenge to unlock your performance report
+                        and answer review.
+                    </p>
+
+                    <a href="#challenge" class="text-button">
+                        Go to challenge
+                        <i class="fa-solid fa-arrow-right"></i>
+                    </a>
+                </div>
+            </section>
+
+            <!-- ==================================
+                FOOTER
+            =================================== -->
+            <footer class="main-footer">
+                <div class="footer-brand">
+                    <span class="brand-mark">F.</span>
+                    <span>KEEP BUILDING.</span>
+                </div>
+
+                <p>
+                    SKILLS CHECK <span>024</span>
+                    <span class="footer-divider">/</span>
+                    SIMPLE QUOTE BLOCK
+                </p>
+
+                <a href="#overview" class="back-to-top">
+                    BACK TO TOP
+                    <i class="fa-solid fa-arrow-up"></i>
+                </a>
+            </footer>
+        </main>
+
+        <script src="./assets/js/main.js" defer></script>
+    </body>
 </html>
